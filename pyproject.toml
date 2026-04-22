@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mwm"
+version = "1.0.0"
+
+requires-python = ">= 3.11.2"
+dependencies = ["numpy",]
+
+authors = [{name="Carles Garcia Palau", email="cgpalau@sjtu.edu.cn"}]
+
+description = "Milky Way Model (mwm)"
+
+readme = "README.md"
+
+license = {file = "LICENSE.txt"}
+
+keywords = ["astrophysics", "galactic dynamics"]
+
+classifiers = ["Intended Audience :: Science/Research",
+               "Topic :: Scientific/Engineering :: Astronomy",
+               "Topic :: Scientific/Engineering :: Physics",
+               "License :: OSI Approved :: MIT License",
+               "Programming Language :: Python :: 3.13",
+               "Operating System :: POSIX :: Linux"]
